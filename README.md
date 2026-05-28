@@ -153,7 +153,7 @@ MIT License
 
 ## 👨‍💻 Author
 
-**Your Name**
+-generaskagiraneza
 - Exam: National Practical Exam 2025
 - Project: Supermarket Sales Management System (SSMS)
 
